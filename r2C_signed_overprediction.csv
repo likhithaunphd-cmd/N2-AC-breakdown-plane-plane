@@ -1,0 +1,10 @@
+model,max_overprediction_pct,gap_mm,gauge_MPa,share_overpredicted_pct,max_underprediction_pct
+Linear (d, p),64.2843,1.0000,0.3000,39.5349,-27.4570
+Full quadratic (d, p),18.5397,1.0000,0.1000,53.4884,-10.1245
+Power law,14.8177,5.0000,0.3000,39.5349,-10.1202
+log-quadratic,12.7273,3.0000,0.3000,41.8605,-10.4006
+log-quad + interaction,19.0337,1.0000,0.1000,44.1860,-10.2471
+thin-plate spline,6.0752,2.0000,0.1000,55.8140,-4.6907
+Paschen + gap correction,19.0481,5.0000,0.3000,39.5349,-16.1969
+Paschen, 3 parameters,25.0450,15.0000,0.1000,53.4884,-52.4641
+Ideal Paschen (peak),60.7193,15.0000,0.1000,76.7442,-46.5568

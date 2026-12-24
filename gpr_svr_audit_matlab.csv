@@ -1,0 +1,3 @@
+model,share_dVdp_negative_pct,min_dVdp_kV_per_MPa
+GPR,3.33,-17.97
+SVR,1.90,-9.44

@@ -1,0 +1,7 @@
+quantity,value
+mean_slope_kV_per_shot,-0.00254
+conditions_p_below_0.05,3
+pooled_slope_kV_per_shot,-0.00254
+pooled_t,-0.5160
+pooled_df,386
+pooled_p_two_sided,0.6061

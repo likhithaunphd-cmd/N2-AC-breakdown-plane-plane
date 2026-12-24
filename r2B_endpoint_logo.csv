@@ -1,0 +1,10 @@
+model,gap_1mm_MAPE,gap_15mm_MAPE,interior_gaps_MAPE,overall_LOGO_MAPE
+Linear (d, p),36.1522,15.4665,11.3755,13.2944
+Full quadratic (d, p),13.5552,1.9214,2.2596,3.0320
+Power law,10.7980,5.1465,5.4646,5.8219
+log-quadratic,7.1156,5.2802,5.4053,5.5188
+log-quad + interaction,11.4677,2.1992,3.6952,4.1679
+thin-plate spline,15.3694,0.1309,1.0497,2.0060
+Paschen + gap correction,8.0986,1.5393,5.6915,5.6663
+Paschen, 3 parameters,50.4435,23.8122,14.2704,17.2379
+Ideal Paschen (peak),41.9114,59.1481,30.3759,32.5189

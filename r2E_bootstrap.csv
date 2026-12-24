@@ -1,0 +1,5 @@
+pair,mape_difference,ci_low_2.5,ci_high_97.5
+log-quadratic - log-quad + interaction,1.2658,-0.0924,2.3924
+log-quad + interaction - thin-plate spline,2.9740,1.8384,4.3336
+Paschen + gap correction - thin-plate spline,4.7422,2.9547,6.5799
+Full quadratic (d, p) - thin-plate spline,1.6900,0.5220,3.3428

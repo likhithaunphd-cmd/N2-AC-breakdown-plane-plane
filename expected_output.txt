@@ -1,0 +1,23 @@
+Reading data from: /mnt/user-data/outputs/N2_supplementary/data/N2_43condition_readings.csv
+=== Data checks ===
+Conditions: 43, shots: 430
+Max |mean(shots) - reported average| = 0.0010 kV
+Shot CV range: 0.28% to 1.67%, median 0.62%
+Highest single shot: 95.63 kV
+
+=== Table 5 (MAPE, %) ===
+model                           LOCO    LOPO-3   vs paper
+Ideal Paschen (peak)           32.52     32.52   match
+log-quadratic                   5.58     11.20   match
+log-quad + interaction          4.31     10.23   match
+full quadratic                  3.03     12.25   match
+power law                       5.63     11.71   match
+thin-plate spline               1.34     10.80   match
+Paschen + gap correction        6.08      8.54   match
+
+=== Drift test (Section 4.2) ===
+Mean per-condition slope: -0.0025 kV/shot
+Conditions with |t| > 2.306 (p < 0.05, df = 8): 3 of 43 (about 2 expected)
+Pooled within-condition slope: -0.00254 kV/shot, t = -0.516, df = 386, p = 0.61
+
+Done. Results written to results_table5.csv and results_drift.csv

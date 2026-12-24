@@ -1,0 +1,10 @@
+model,grid_pct_dVdp_negative,min_dVdp_kV_per_MPa,grid_pct_dVdd_negative,min_dVdd_kV_per_mm
+Linear (d, p),0.0000,127.3932,0.0000,4.0306
+Full quadratic (d, p),2.9633,-38.7568,0.0000,1.0844
+Power law,0.0000,41.0825,0.0000,1.9600
+log-quadratic,0.0000,43.5187,0.0000,2.3668
+log-quad + interaction,0.0000,22.0464,0.0000,2.0809
+thin-plate spline,0.0000,4.9733,0.0000,0.9722
+Paschen + gap correction,0.0000,56.1174,0.0000,2.2826
+Paschen, 3 parameters,0.0000,25.6923,0.0000,3.8815
+Ideal Paschen (peak),0.0000,32.7356,0.0000,5.2326

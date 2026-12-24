@@ -1,0 +1,11 @@
+model_A,model_B,mape_difference_A_minus_B,ci_low_2.5,ci_high_97.5
+GPR,SVR,-0.6019,-1.3142,-0.1073
+GPR,thin-plate spline,-0.1560,-0.9143,0.4541
+GPR,LM-ANN plain,-1.3456,-2.8767,-0.3274
+GPR,LM-ANN penalized,-1.3839,-2.6237,-0.5141
+SVR,thin-plate spline,0.4459,-0.2156,1.2306
+SVR,LM-ANN plain,-0.7437,-1.6955,-0.0317
+SVR,LM-ANN penalized,-0.7820,-1.4289,-0.2454
+thin-plate spline,LM-ANN plain,-1.1895,-2.8200,-0.0420
+thin-plate spline,LM-ANN penalized,-1.2278,-2.5378,-0.2499
+LM-ANN plain,LM-ANN penalized,-0.0383,-0.3251,0.3410
